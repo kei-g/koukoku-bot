@@ -5,7 +5,7 @@
   },
   "dependencies": {
     "@redis/client": "^6.4.0",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "description": "Bot for telnets://koukoku.shadan.open.ad.jp",
   "devDependencies": {
